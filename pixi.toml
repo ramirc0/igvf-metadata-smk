@@ -11,10 +11,10 @@ python = "3.13.*"
 polars = "*"
 
 [pypi-dependencies]
-snakemake = { git = "https://github.com/snakemake/snakemake.git", rev = "184ad191db1b5517fa98139d0597453f241be781" }
-snakemake-software-deployment-plugin-pixi = { git = "https://github.com/cademirch/snakemake-software-deployment-plugin-pixi.git", rev = "315e0f3113daefc2dfeda3a48777cd1acb2707e0" }
-snakemake-executor-plugin-slurm = { git = "https://github.com/snakemake/snakemake-executor-plugin-slurm.git", rev = "8c2af56eb7dd1e0b78866691d6981f1d8327e0db" }
-snakemake-executor-plugin-slurm-jobstep = "==0.6.1"
+snakemake = { git = "https://github.com/snakemake/snakemake.git", rev = "4bea323113c0037a06e6d1a4d887e023c51c1bc3" }
+snakemake-software-deployment-plugin-pixi = { git = "https://github.com/cademirch/snakemake-software-deployment-plugin-pixi.git", rev = "0bdce9248347123de5d130e8ebf2e1c930f597a7" }
+snakemake-executor-plugin-slurm = { git = "https://github.com/snakemake/snakemake-executor-plugin-slurm.git", rev = "1e3b84feb388c70046da9a000a1a61dfa4c1de3c" }
+snakemake-executor-plugin-slurm-jobstep = "==0.6.2"
 
 [tasks]
 # Three reports, fetched anonymously from the live IGVF API.
