@@ -140,7 +140,7 @@ Add a rule dependency with `pixi add <pkg>` there.
   also empty without them.
 - **A fetch fails with HTTP 401.** The portal rejected the key. It does not fall
   back to anonymous.
-- **Every rule reran.** Any change to the rule env manifest or lock reruns every
+- **Every rule reran.** Any change to the packages in the rule env reruns every
   rule, `fetch_report` included. Rerunning an existing `run_id` then overwrites
   that snapshot. Pass `--rerun-triggers mtime` to keep it. Changing
   `credentials` has the same effect.
