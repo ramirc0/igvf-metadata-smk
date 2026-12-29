@@ -20,7 +20,7 @@ rule provenance:
         SOFTWARE_ENV
     shell:
         r"""
-        exec &> >(tee {log:q})
+        exec >{log:q} 2>&1
 
         python {workflow.basedir:q}/scripts/provenance.py \
             --raw {input.raw:q} \
@@ -50,7 +50,7 @@ rule summary_card:
         SOFTWARE_ENV
     shell:
         r"""
-        exec &> >(tee {log:q})
+        exec >{log:q} 2>&1
 
         python {workflow.basedir:q}/scripts/summary_card.py \
             --provenance {input:q} \

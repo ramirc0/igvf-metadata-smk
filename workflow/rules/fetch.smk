@@ -17,7 +17,7 @@ rule fetch_report:
         SOFTWARE_ENV
     shell:
         r"""
-        exec &> >(tee {log:q})
+        exec >{log:q} 2>&1
 
         python {workflow.basedir:q}/scripts/fetch_report.py \
             --url {params.url:q} \
@@ -41,7 +41,7 @@ rule report_parquet:
         SOFTWARE_ENV
     shell:
         r"""
-        exec &> >(tee {log:q})
+        exec >{log:q} 2>&1
 
         python {workflow.basedir:q}/scripts/report_to_parquet.py \
             --input {input:q} \
@@ -64,7 +64,7 @@ rule report_tsv:
         SOFTWARE_ENV
     shell:
         r"""
-        exec &> >(tee {log:q})
+        exec >{log:q} 2>&1
 
         python {workflow.basedir:q}/scripts/parquet_to_tsv.py \
             --input {input:q} \
